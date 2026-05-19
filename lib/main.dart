@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:my_port_folio/mobile/home_mobile.dart';
 import 'package:my_port_folio/web/home_web.dart';
 
 void main() {
@@ -11,16 +10,9 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      home: LayoutBuilder(
-        builder: (context, constrains) {
-          if (constrains.maxWidth >= 1000) {
-            return HomeWeb();
-          } else {
-            return HomeMobile();
-          }
-        },
-      ),
+    return const MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: HomeWeb(),
     );
   }
 }
